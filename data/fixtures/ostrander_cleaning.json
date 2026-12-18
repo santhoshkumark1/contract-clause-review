@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {
+      "clause_id": "liability_cap",
+      "status": "missing",
+      "risk": "medium",
+      "quote": "",
+      "explanation": "The agreement has an insurance clause but no limitation of liability."
+    },
+    {
+      "clause_id": "termination",
+      "status": "deviation",
+      "risk": "high",
+      "quote": "Either party may terminate this agreement if the other commits a material breach and does not remedy it within thirty (30) days of being notified.",
+      "explanation": "Only termination for breach is available; the client has no right to terminate for convenience."
+    },
+    {
+      "clause_id": "auto_renewal",
+      "status": "deviation",
+      "risk": "medium",
+      "quote": "the agreement renews automatically for further periods of twelve (12) months unless either party gives notice of non-renewal at least ninety (90) days before the renewal date.",
+      "explanation": "A 90-day notice window is longer than the 60-day standard but does not exceed the 90-day high-risk threshold."
+    },
+    {
+      "clause_id": "payment_terms",
+      "status": "compliant",
+      "risk": "low",
+      "quote": "Client pays invoices within 60 days of getting them.",
+      "explanation": "Net 60 exceeds the net 45 standard."
+    }
+  ]
+}

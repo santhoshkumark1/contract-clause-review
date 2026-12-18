@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {
+      "clause_id": "liability_cap",
+      "status": "compliant",
+      "risk": "low",
+      "quote": "each party's aggregate liability under this Agreement will not exceed the fees paid or payable in the twelve (12) months preceding the event giving rise to the claim.",
+      "explanation": "Cap equals 12 months' fees with carve-outs for confidentiality, IP indemnity and gross negligence, matching the playbook."
+    },
+    {
+      "clause_id": "termination",
+      "status": "compliant",
+      "risk": "low",
+      "quote": "Buyer may terminate this Agreement for convenience on sixty (60) days' written notice to Supplier, without penalty.",
+      "explanation": "60 days' notice with no fee meets the standard; a 30-day cure period for breach is also present."
+    },
+    {
+      "clause_id": "auto_renewal",
+      "status": "compliant",
+      "risk": "low",
+      "quote": "This Agreement will automatically renew for successive twelve (12) month terms unless either party gives written notice of non-renewal at least sixty (60) days before the end of the then-current term.",
+      "explanation": "Auto-renewal is limited to 12-month terms with a 60-day notice window, within the standard."
+    },
+    {
+      "clause_id": "payment_terms",
+      "status": "compliant",
+      "risk": "low",
+      "quote": "Buyer will pay each undisputed invoice within forty-five (45) days of receipt.",
+      "explanation": "Net 45 from receipt with late interest capped at 1% per month meets the standard."
+    }
+  ]
+}

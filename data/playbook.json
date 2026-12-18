@@ -1,0 +1,28 @@
+{
+  "clauses": [
+    {
+      "id": "liability_cap",
+      "name": "Limitation of liability",
+      "standard": "Supplier's aggregate liability is capped at no less than the fees paid or payable in the 12 months before the claim, with carve-outs (uncapped) for breach of confidentiality, IP indemnity, and gross negligence or wilful misconduct.",
+      "high_risk_if": "The cap is below 3 months' fees or a small fixed amount, there are no carve-outs, or the buyer's own liability is uncapped while the supplier's is capped."
+    },
+    {
+      "id": "termination",
+      "name": "Termination rights",
+      "standard": "Buyer may terminate for convenience on no more than 60 days' written notice without a fee, and either party may terminate for material breach not cured within 30 days.",
+      "high_risk_if": "Buyer has no termination for convenience, the notice period exceeds 120 days, or termination triggers a fee or payment of remaining-term charges."
+    },
+    {
+      "id": "auto_renewal",
+      "name": "Auto-renewal",
+      "standard": "Renewal requires mutual written agreement, or auto-renewal is limited to terms of 12 months or less with a non-renewal notice window of 60 days or less.",
+      "high_risk_if": "The non-renewal notice window exceeds 90 days, renewal terms exceed 12 months, or renewal allows a price increase above 5% without consent."
+    },
+    {
+      "id": "payment_terms",
+      "name": "Payment terms",
+      "standard": "Payment is due net 45 days or longer from receipt of a valid invoice, late interest is at most 1% per month, and no prepayment is required.",
+      "high_risk_if": "Payment is due in fewer than 15 days, prepayment exceeds 25% of fees, or late interest exceeds 1.5% per month."
+    }
+  ]
+}

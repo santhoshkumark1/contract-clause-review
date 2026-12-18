@@ -1,0 +1,20 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+
+This Subscription Agreement is entered into by Tesserine Foods Inc. ("Subscriber") and Vellacott Software Pty ("Vendor"). This agreement is fictional.
+
+1. Subscription. Vendor grants Subscriber access to its inventory forecasting platform for the number of users in the Order Form.
+
+2. Term. 2.1 The subscription term is twelve (12) months. 2.2 The subscription will renew for successive twelve (12) month periods unless either party provides written notice of non-renewal at least thirty (30) days before the end of the current period. 2.3 Renewal pricing may not increase by more than 3% over the prior term.
+
+3. Fees and Payment.
+3.1 Fees are invoiced annually in advance.
+3.2 Invoices are due within thirty (30) days of the invoice date.
+3.3 Late amounts accrue interest at 1.5% per month.
+
+4. Termination.
+4.1 Subscriber may terminate for convenience on thirty (30) days' written notice and will receive a pro-rata refund of prepaid fees for the unused period.
+4.2 Either party may terminate for material breach not cured within thirty (30) days of written notice.
+
+5. Limitation of Liability.
+5.1 Vendor's aggregate liability under this Agreement shall not exceed the fees paid by Subscriber in the twelve (12) months preceding the claim.
+5.2 The cap in Section 5.1 does not apply to Vendor's confidentiality obligations, its intellectual property indemnity, or gross negligence or wilful misconduct.

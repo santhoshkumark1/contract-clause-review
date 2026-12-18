@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {
+      "clause_id": "liability_cap",
+      "status": "deviation",
+      "risk": "high",
+      "quote": "Provider’s total liability for all claims arising out of or relating to this Agreement shall not exceed five thousand US dollars (US$5,000).",
+      "explanation": "A fixed US$5,000 cap with no carve-outs, while the customer's indemnity is unlimited, triggers the high-risk rule."
+    },
+    {
+      "clause_id": "termination",
+      "status": "deviation",
+      "risk": "high",
+      "quote": "Customer may terminate this Agreement for convenience on one hundred eighty (180) days' notice, provided that Customer pays all charges that would have been payable for the remainder of the then-current term.",
+      "explanation": "180 days' notice plus payment of remaining-term charges is effectively no termination for convenience."
+    },
+    {
+      "clause_id": "auto_renewal",
+      "status": "deviation",
+      "risk": "high",
+      "quote": "this Agreement shall renew automatically for additional terms of twenty-four (24) months each unless Customer notifies Provider in writing no later than one hundred eighty (180) days prior to expiry.",
+      "explanation": "24-month renewal terms and a 180-day notice window both exceed the high-risk thresholds; 9% price increases are also allowed."
+    },
+    {
+      "clause_id": "payment_terms",
+      "status": "deviation",
+      "risk": "high",
+      "quote": "Customer shall pay 50% of the estimated annual charges in advance on the Effective Date.",
+      "explanation": "50% prepayment, net 10 days and 2% monthly interest all breach the high-risk thresholds."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+COMPONENT PURCHASE AGREEMENT
+
+This agreement is between Tesserine Foods Inc. ("Buyer") and Halvorsen Fabrication Ltd ("Seller"). The parties and terms are fictional.
+
+1. Products. Seller will supply stainless steel conveyor components according to the specifications in Exhibit 1.
+
+2. Term. This agreement starts on the Effective Date and continues for twenty-four (24) months. Any renewal requires a written amendment signed by both parties.
+
+3. Price and Payment.
+3.1 Seller will invoice upon delivery.
+3.2 Buyer shall pay each correct invoice within thirty (30) days after receipt.
+3.3 Interest on late payments accrues at 1% per month.
+
+4. Termination.
+4.1 Buyer may terminate this agreement for any reason on ninety (90) days' written notice.
+4.2 Either party may terminate for material breach that remains uncured thirty (30) days after written notice.
+
+5. Limitation of Liability.
+5.1 Seller's aggregate liability shall not exceed the amounts paid by Buyer in the six (6) months immediately preceding the claim.
+5.2 The limitation in Section 5.1 does not apply to breach of confidentiality obligations, Seller's IP indemnity, or gross negligence or wilful misconduct.
+
+6. Warranty. Seller warrants the products will be free from material defects for twelve (12) months from delivery.

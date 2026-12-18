@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {
+      "clause_id": "liability_cap",
+      "status": "compliant",
+      "risk": "low",
+      "quote": "Vendor's aggregate liability under this Agreement shall not exceed the fees paid by Subscriber in the twelve (12) months preceding the claim.",
+      "explanation": "12-month cap with the required carve-outs in Section 5.2."
+    },
+    {
+      "clause_id": "termination",
+      "status": "compliant",
+      "risk": "low",
+      "quote": "Subscriber may terminate for convenience on thirty (30) days' written notice and will receive a pro-rata refund of prepaid fees for the unused period.",
+      "explanation": "30 days' notice with a refund and no fee meets the standard."
+    },
+    {
+      "clause_id": "auto_renewal",
+      "status": "compliant",
+      "risk": "low",
+      "quote": "The subscription will renew for successive twelve (12) month periods unless either party provides written notice of non-renewal at least thirty (30) days before the end of the current period.",
+      "explanation": "12-month renewals, a 30-day window and a 3% price cap are within the standard."
+    },
+    {
+      "clause_id": "payment_terms",
+      "status": "deviation",
+      "risk": "high",
+      "quote": "Fees are invoiced annually in advance.",
+      "explanation": "Annual billing in advance is a 100% prepayment, above the 25% high-risk threshold; net 30 is also short of net 45."
+    }
+  ]
+}

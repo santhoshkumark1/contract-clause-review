@@ -1,0 +1,32 @@
+{
+  "brightmoor_packaging": {
+    "liability_cap": {"status": "compliant", "risk": "low", "evidence": "aggregate liability under this Agreement will not exceed the fees paid or payable in the twelve (12) months"},
+    "termination": {"status": "compliant", "risk": "low", "evidence": "terminate this Agreement for convenience on sixty (60) days' written notice"},
+    "auto_renewal": {"status": "compliant", "risk": "low", "evidence": "automatically renew for successive twelve (12) month terms"},
+    "payment_terms": {"status": "compliant", "risk": "low", "evidence": "within forty-five (45) days of receipt"}
+  },
+  "quillon_logistics": {
+    "liability_cap": {"status": "deviation", "risk": "high", "evidence": "shall not exceed five thousand US dollars (US$5,000)"},
+    "termination": {"status": "deviation", "risk": "high", "evidence": "Customer pays all charges that would have been payable for the remainder of the then-current term"},
+    "auto_renewal": {"status": "deviation", "risk": "high", "evidence": "renew automatically for additional terms of twenty-four (24) months"},
+    "payment_terms": {"status": "deviation", "risk": "high", "evidence": "pay 50% of the estimated annual charges in advance"}
+  },
+  "halvorsen_fabrication": {
+    "liability_cap": {"status": "deviation", "risk": "medium", "evidence": "amounts paid by Buyer in the six (6) months immediately preceding the claim"},
+    "termination": {"status": "deviation", "risk": "medium", "evidence": "terminate this agreement for any reason on ninety (90) days' written notice"},
+    "auto_renewal": {"status": "compliant", "risk": "low", "evidence": "Any renewal requires a written amendment signed by both parties"},
+    "payment_terms": {"status": "deviation", "risk": "medium", "evidence": "within thirty (30) days after receipt"}
+  },
+  "ostrander_cleaning": {
+    "liability_cap": {"status": "missing", "risk": "medium", "evidence": null},
+    "termination": {"status": "deviation", "risk": "high", "evidence": "terminate this agreement if the other commits a material breach"},
+    "auto_renewal": {"status": "deviation", "risk": "medium", "evidence": "at least ninety (90) days before the renewal date"},
+    "payment_terms": {"status": "compliant", "risk": "low", "evidence": "within sixty (60) days of receipt"}
+  },
+  "vellacott_software": {
+    "liability_cap": {"status": "compliant", "risk": "low", "evidence": "shall not exceed the fees paid by Subscriber in the twelve (12) months preceding the claim"},
+    "termination": {"status": "compliant", "risk": "low", "evidence": "terminate for convenience on thirty (30) days' written notice"},
+    "auto_renewal": {"status": "compliant", "risk": "low", "evidence": "at least thirty (30) days before the end of the current period"},
+    "payment_terms": {"status": "deviation", "risk": "high", "evidence": "Fees are invoiced annually in advance"}
+  }
+}

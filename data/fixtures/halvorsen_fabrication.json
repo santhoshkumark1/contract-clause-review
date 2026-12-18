@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {
+      "clause_id": "liability_cap",
+      "status": "deviation",
+      "risk": "medium",
+      "quote": "Seller's aggregate liability shall not exceed the amounts paid by Buyer in the six (6) months immediately preceding the claim.",
+      "explanation": "A 6-month cap is below the 12-month standard but above the 3-month high-risk floor, and carve-outs are present."
+    },
+    {
+      "clause_id": "termination",
+      "status": "deviation",
+      "risk": "low",
+      "quote": "Buyer may terminate this agreement for any reason on ninety (90) days' written notice.",
+      "explanation": "90 days' notice is longer than the 60-day standard but no fee applies."
+    },
+    {
+      "clause_id": "auto_renewal",
+      "status": "compliant",
+      "risk": "low",
+      "quote": "Any renewal requires a written amendment signed by both parties.",
+      "explanation": "Renewal requires mutual written agreement, which meets the standard."
+    },
+    {
+      "clause_id": "payment_terms",
+      "status": "deviation",
+      "risk": "medium",
+      "quote": "Buyer shall pay each correct invoice within thirty (30) days after receipt.",
+      "explanation": "Net 30 is shorter than the net 45 standard but not below the 15-day high-risk threshold."
+    }
+  ]
+}
